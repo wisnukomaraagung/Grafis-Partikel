@@ -15,7 +15,11 @@ var magicTime  = 0;
 
 function resize() {
   var w = window.innerWidth;
-  var h = window.innerHeight - 140;
+  var headerHeight = document.querySelector('header').offsetHeight || 0;
+  var tabsHeight = document.querySelector('.tabs').offsetHeight || 0;
+  var infoHeight = document.querySelector('.info-bar').offsetHeight || 0;
+  var h = window.innerHeight - headerHeight - tabsHeight - infoHeight;
+  if (h < 200) h = 200;
   renderer.setSize(w, h);
   if (camera) {
     camera.aspect = w / h;

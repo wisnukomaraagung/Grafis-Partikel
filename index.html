@@ -3,7 +3,8 @@
 
 <head>
   <meta charset="UTF-8" />
-  <title>Particle System - Pemrograman Grafis - Wisnukmr</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Partikel - Pemrograman Grafis - Wisnukmr</title>
   <style>
     * {
       box-sizing: border-box;
@@ -11,10 +12,16 @@
       padding: 0;
     }
 
+    html, body {
+      height: 100%;
+      overflow-x: hidden;
+    }
+
     body {
       background: #111;
       color: #eee;
       font-family: monospace;
+      min-height: 100vh;
     }
 
     header {
@@ -35,6 +42,8 @@
 
     .tabs {
       display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 8px;
       padding: 14px 24px;
       border-bottom: 1px solid #222;
@@ -66,6 +75,8 @@
     #canvas-wrap {
       position: relative;
       background: #000;
+      max-width: 1200px;
+      margin: 0 auto;
     }
 
     canvas {
@@ -89,6 +100,8 @@
       color: #666;
       border-top: 1px solid #1e1e1e;
       background: #111;
+      max-width: 1200px;
+      margin: 0 auto;
     }
   </style>
 </head>
@@ -96,7 +109,8 @@
 <body>
 
   <header>
-    <h1>Particle System — Pemrograman Grafis - Wisnukmr</h1>
+    <h1>Sistem Partikel — Pemrograman Grafis - Wisnukmr</h1>
+    <p>Pilih efek partikel di bawah, lalu lihat animasi 3D di area hitam.</p>
   </header>
 
   <div class="tabs">
