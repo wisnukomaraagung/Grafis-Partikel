@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Particle System - Pemrograman Grafis - Wisnukmr</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #111;
+      color: #eee;
+      font-family: monospace;
+    }
+
+    header {
+      padding: 16px 24px;
+      border-bottom: 1px solid #333;
+    }
+
+    header h1 {
+      font-size: 18px;
+      color: #fff;
+    }
+
+    header p {
+      font-size: 12px;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      padding: 14px 24px;
+      border-bottom: 1px solid #222;
+    }
+
+    .tab-btn {
+      padding: 8px 18px;
+      border: 1px solid #444;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-family: monospace;
+      background: #1a1a1a;
+      color: #ccc;
+      transition: all 0.15s;
+    }
+
+    .tab-btn:hover {
+      background: #252525;
+      color: #fff;
+    }
+
+    .tab-btn.active {
+      background: #2a2a2a;
+      border-color: #888;
+      color: #fff;
+    }
+
+    #canvas-wrap {
+      position: relative;
+      background: #000;
+    }
+
+    canvas {
+      display: block;
+      width: 100% !important;
+    }
+
+    #scene-label {
+      position: absolute;
+      top: 12px;
+      left: 16px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.6);
+      pointer-events: none;
+      font-family: monospace;
+    }
+
+    .info-bar {
+      padding: 10px 24px;
+      font-size: 12px;
+      color: #666;
+      border-top: 1px solid #1e1e1e;
+      background: #111;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Particle System — Pemrograman Grafis - Wisnukmr</h1>
+  </header>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-scene="smoke">1. Asap</button>
+    <button class="tab-btn" data-scene="explosion">2. Ledakan</button>
+    <button class="tab-btn" data-scene="rain">3. Hujan</button>
+    <button class="tab-btn" data-scene="magic">4. Efek Sihir</button>
+  </div>
+
+  <div id="canvas-wrap">
+    <span id="scene-label">Asap</span>
+    <canvas id="c"></canvas>
+  </div>
+  <div class="info-bar" id="info-bar">
+    Partikel asap bergerak ke atas, menyebar horizontal, dan direset ke titik asal saat melewati batas atas.
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
